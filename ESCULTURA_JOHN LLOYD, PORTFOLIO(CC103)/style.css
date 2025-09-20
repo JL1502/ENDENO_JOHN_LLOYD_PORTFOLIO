@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page {
+    width: 8.5in;
+    height: 25in;
+    padding: 40px;
+    background-color: white;
+}
+.Resume {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    
+}
+ .Resume img {
+    width: 120px;
+    height: 120px;
+    border-radius: 5px;
+    object-fit: cover;
+    border: 1px solid #000;
+ }
+
+ .ul {
+    margin: 0 0 15px 20px;
+    padding: 0;
+ }
+
+ .resume_title {
+    text-align: center;
+    margin-bottom: 20px;
+ }
+
+ .Navigation {
+   text-align: center;
+   background-color: blanchedalmond;
+   border-radius: 8px;
+   padding: 10px;
+   position: sticky;
+   top: 0;
+ }
+
+ .Navigation a {
+    font-size: 1.5rem;
+    color: black;
+    text-decoration: none;
+    margin:  50px;
+
+   
+ }
+ .Navigation a:hover {
+    color: black;
+    border-bottom: 2px solid black;
+ }
+
+ 
+
+ 
